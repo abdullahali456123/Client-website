@@ -1,0 +1,406 @@
+/* Navbar start */
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+  color: #000;
+  font-weight: 600;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #e60000;
+  /* red hover */
+}
+
+.navbar-nav .nav-link.sale {
+  color: red;
+  font-weight: 700;
+}
+
+.navbar-nav .nav-link.text-muted {
+  color: gray !important;
+}
+
+#cart-icon {
+  position: relative;
+  display: flex;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+#cart-icon .cart-item-count {
+  position: absolute;
+  top: 0;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  background: #e35f26;
+  border-radius: 50%;
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  visibility: hidden;
+}
+
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+/* navbar CSS ended */
+
+
+/* CAROUSEL CSS START */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Banner section */
+.banner {
+  width: 100%;
+  height: 80vh;
+  /* same height as Metro banner */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Caption text styling */
+.carousel-caption {
+  bottom: 15%;
+  right: 8%;
+  text-align: right;
+}
+
+.carousel-caption h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.carousel-caption h3 {
+  font-size: 2rem;
+  color: #000;
+  margin-top: 10px;
+}
+
+.carousel-caption p {
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  margin-top: 8px;
+}
+
+/* Controls styling for visibility */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banner {
+    height: 60vh;
+  }
+
+  .carousel-caption {
+    right: 5%;
+    bottom: 10%;
+    text-align: center;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption h3 {
+    font-size: 1.3rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+}
+
+/* CAROUSEL CSS END */
+
+
+/* CARDS CSS START */
+
+.shop {
+  padding: 100px 9% 30px;
+}
+
+.product-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.product-box .img-box {
+  display: flex;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  transition: 0.5s;
+}
+
+.img-box:hover img {
+  transform: scale(1.1);
+}
+
+.product-box .product-title {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.product-box .price-and-cart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-and-cart .price {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.price-and-cart .add-cart {
+  padding: 10px;
+  background: #e35f26;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* CARDS CSS ENDS */
+
+/* footer starts */
+.footer {
+  background-color: #f8f8f8;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+}
+
+.footer h5,
+.footer h6 {
+  color: #000;
+}
+
+.footer p,
+.footer a {
+  color: #555;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #000;
+}
+
+.footer .social-icons a {
+  font-size: 20px;
+  margin-right: 12px;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.footer .social-icons a:hover {
+  color: #000;
+}
+
+.newsletter-form input {
+  border-radius: 30px 0 0 30px;
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+}
+
+.newsletter-form button {
+  border-radius: 0 30px 30px 0;
+  padding: 10px 20px;
+}
+
+/* footer end */
+
+/* ADD TO CART CSS START */
+.cart {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 360px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  padding: 65px 20px 40px;
+  z-index: 100;
+  overflow: auto;
+  transition: 0.5s;
+}
+
+.cart.active {
+  right: 0;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 30px;
+}
+
+.cart-box {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.cart-box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.cart-detail {
+  display: grid;
+  gap: 8px;
+  margin-right: auto;
+}
+
+.cart-product-title {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.cart-price {
+  font-weight: 500;
+}
+
+.cart-quality {
+  display: flex;
+  width: 100px;
+  border: 1px solid #999;
+}
+
+.cart-quality button {
+  background: transparent;
+  width: 30px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-quality #decrement {
+  color: #999;
+}
+
+.cart-quality .number {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  border-left: 1px solid #999;
+  border-right: 1px solid #999;
+  cursor: default;
+}
+
+.cart-remove {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.total {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.total-price {
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+.btn-buy {
+  display: block;
+  padding: 10px 30px;
+  background: #e35f26;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #fff;
+  margin: 20px auto 0;
+  cursor: pointer;
+}
+
+#cart-close {
+  position: absolute;
+  top: 20px;
+  right: 15px;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+.btn-delete-all {
+  width: 100%;
+  padding: 10px;
+  background: #e60000;
+  /* Red */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-delete-all:hover {
+  background: #c40000;
+  /* Darker Red on Hover */
+}
+
+.btn-delete-all:active {
+  transform: scale(0.95);
+  /* Button press animation */
+}
+
+
+/* ADD TO CART CSS END */
